@@ -1,0 +1,380 @@
+{
+  "pria/pendek": {
+    "fx": 0.14,
+    "fy": 0.34,
+    "fw": 0.72,
+    "fh": 0.629,
+    "ar": 0.85
+  },
+  "pria/belah": {
+    "fx": 0.14,
+    "fy": 0.297,
+    "fw": 0.72,
+    "fh": 0.672,
+    "ar": 0.877
+  },
+  "pria/fade": {
+    "fx": 0.14,
+    "fy": 0.308,
+    "fw": 0.72,
+    "fh": 0.66,
+    "ar": 0.858
+  },
+  "pria/peci": {
+    "fx": 0.14,
+    "fy": 0.393,
+    "fw": 0.72,
+    "fh": 0.576,
+    "ar": 0.854
+  },
+  "pria/kacamata": {
+    "fx": 0.14,
+    "fy": 0.309,
+    "fw": 0.72,
+    "fh": 0.659,
+    "ar": 0.856
+  },
+  "pria/mature_kumis": {
+    "fx": 0.14,
+    "fy": 0.292,
+    "fw": 0.72,
+    "fh": 0.68,
+    "ar": 0.856
+  },
+  "pria/boy_kid": {
+    "fx": 0.183,
+    "fy": 0.428,
+    "fw": 0.627,
+    "fh": 0.544,
+    "ar": 0.955
+  },
+  "pria/senior_grey": {
+    "fx": 0.14,
+    "fy": 0.247,
+    "fw": 0.72,
+    "fh": 0.728,
+    "ar": 0.857
+  },
+  "pria/senior_kacamata": {
+    "fx": 0.14,
+    "fy": 0.249,
+    "fw": 0.72,
+    "fh": 0.725,
+    "ar": 0.856
+  },
+  "pria/senior_peci": {
+    "fx": 0.14,
+    "fy": 0.364,
+    "fw": 0.72,
+    "fh": 0.611,
+    "ar": 0.852
+  },
+  "pria/elder_white": {
+    "fx": 0.14,
+    "fy": 0.262,
+    "fw": 0.72,
+    "fh": 0.719,
+    "ar": 0.845
+  },
+  "pria/elder_peci": {
+    "fx": 0.14,
+    "fy": 0.343,
+    "fw": 0.72,
+    "fh": 0.638,
+    "ar": 0.853
+  },
+  "wanita/panjang": {
+    "fx": 0.163,
+    "fy": 0.215,
+    "fw": 0.705,
+    "fh": 0.541,
+    "ar": 0.751
+  },
+  "wanita/bergelombang": {
+    "fx": 0.2,
+    "fy": 0.265,
+    "fw": 0.555,
+    "fh": 0.505,
+    "ar": 0.861
+  },
+  "wanita/cepuk": {
+    "fx": 0.165,
+    "fy": 0.265,
+    "fw": 0.682,
+    "fh": 0.702,
+    "ar": 1.035
+  },
+  "wanita/hijab_terracotta": {
+    "fx": 0.143,
+    "fy": 0.203,
+    "fw": 0.726,
+    "fh": 0.557,
+    "ar": 0.721
+  },
+  "wanita/hijab_navy": {
+    "fx": 0.153,
+    "fy": 0.214,
+    "fw": 0.67,
+    "fh": 0.532,
+    "ar": 0.715
+  },
+  "wanita/hijab_cream": {
+    "fx": 0.153,
+    "fy": 0.214,
+    "fw": 0.67,
+    "fh": 0.532,
+    "ar": 0.712
+  },
+  "wanita/hijab_pink": {
+    "fx": 0.152,
+    "fy": 0.216,
+    "fw": 0.673,
+    "fh": 0.535,
+    "ar": 0.712
+  },
+  "wanita/hijab_teal": {
+    "fx": 0.156,
+    "fy": 0.214,
+    "fw": 0.664,
+    "fh": 0.532,
+    "ar": 0.718
+  },
+  "wanita/girl_kid": {
+    "fx": 0.204,
+    "fy": 0.34,
+    "fw": 0.594,
+    "fh": 0.63,
+    "ar": 1.064
+  },
+  "wanita/mature_cepuk": {
+    "fx": 0.162,
+    "fy": 0.26,
+    "fw": 0.669,
+    "fh": 0.703,
+    "ar": 0.927
+  },
+  "wanita/mature_hijab": {
+    "fx": 0.175,
+    "fy": 0.244,
+    "fw": 0.646,
+    "fh": 0.577,
+    "ar": 0.78
+  },
+  "wanita/senior_cepuk": {
+    "fx": 0.144,
+    "fy": 0.262,
+    "fw": 0.705,
+    "fh": 0.706,
+    "ar": 0.866
+  },
+  "wanita/senior_hijab": {
+    "fx": 0.166,
+    "fy": 0.244,
+    "fw": 0.669,
+    "fh": 0.584,
+    "ar": 0.803
+  },
+  "wanita/elder_hijab": {
+    "fx": 0.166,
+    "fy": 0.244,
+    "fw": 0.669,
+    "fh": 0.584,
+    "ar": 0.806
+  },
+  "pria/pejabat_senior": {
+    "fx": 0.155,
+    "fy": 0.256,
+    "fw": 0.69,
+    "fh": 0.728,
+    "ar": 0.861
+  },
+  "pria/pengusaha_muda": {
+    "fx": 0.164,
+    "fy": 0.3,
+    "fw": 0.678,
+    "fh": 0.683,
+    "ar": 0.844
+  },
+  "pria/pengusaha_berewok": {
+    "fx": 0.161,
+    "fy": 0.228,
+    "fw": 0.677,
+    "fh": 0.7,
+    "ar": 0.861
+  },
+  "pria/pejabat_tegas": {
+    "fx": 0.157,
+    "fy": 0.206,
+    "fw": 0.686,
+    "fh": 0.778,
+    "ar": 0.883
+  },
+  "wanita/pejabat_wanita": {
+    "fx": 0.202,
+    "fy": 0.272,
+    "fw": 0.601,
+    "fh": 0.711,
+    "ar": 0.961
+  },
+  "wanita/pengusaha_wanita": {
+    "fx": 0.211,
+    "fy": 0.244,
+    "fw": 0.583,
+    "fh": 0.689,
+    "ar": 0.972
+  },
+  "wanita/guru_wanita": {
+    "fx": 0.157,
+    "fy": 0.228,
+    "fw": 0.686,
+    "fh": 0.739,
+    "ar": 0.883
+  },
+  "wanita/pasangan_wanita": {
+    "fx": 0.222,
+    "fy": 0.222,
+    "fw": 0.556,
+    "fh": 0.661,
+    "ar": 1.0
+  },
+  "pria/rival_pria": {
+    "fx": 0.149,
+    "fy": 0.306,
+    "fw": 0.701,
+    "fh": 0.678,
+    "ar": 0.856
+  },
+  "pria/teman_pria": {
+    "fx": 0.175,
+    "fy": 0.317,
+    "fw": 0.645,
+    "fh": 0.667,
+    "ar": 0.922
+  },
+  "wanita/rival_wanita": {
+    "fx": 0.152,
+    "fy": 0.239,
+    "fw": 0.696,
+    "fh": 0.744,
+    "ar": 0.878
+  },
+  "wanita/teman_hijab": {
+    "fx": 0.163,
+    "fy": 0.256,
+    "fw": 0.673,
+    "fh": 0.628,
+    "ar": 0.817
+  },
+  "pria/anak_laki_ceria": {
+    "fx": 0.168,
+    "fy": 0.339,
+    "fw": 0.647,
+    "fh": 0.644,
+    "ar": 0.928
+  },
+  "wanita/anak_perempuan_pita": {
+    "fx": 0.186,
+    "fy": 0.294,
+    "fw": 0.629,
+    "fh": 0.628,
+    "ar": 0.928
+  },
+  "pria/guru_pria": {
+    "fx": 0.168,
+    "fy": 0.261,
+    "fw": 0.671,
+    "fh": 0.722,
+    "ar": 0.894
+  },
+  "wanita/ibu_hijab": {
+    "fx": 0.171,
+    "fy": 0.256,
+    "fw": 0.665,
+    "fh": 0.672,
+    "ar": 0.878
+  },
+  "pria/topi_polri": {
+    "fx": 0.172,
+    "fy": 0.3,
+    "fw": 0.65,
+    "fh": 0.678,
+    "ar": 0.906
+  },
+  "pria/topi_tni_putih": {
+    "fx": 0.172,
+    "fy": 0.333,
+    "fw": 0.65,
+    "fh": 0.644,
+    "ar": 0.906
+  },
+  "pria/peci_presiden": {
+    "fx": 0.131,
+    "fy": 0.383,
+    "fw": 0.725,
+    "fh": 0.594,
+    "ar": 0.85
+  },
+  "pria/topi_dokter": {
+    "fx": 0.129,
+    "fy": 0.389,
+    "fw": 0.729,
+    "fh": 0.589,
+    "ar": 0.861
+  },
+  "pria/papua_afro": {
+    "fx": 0.13,
+    "fy": 0.27,
+    "fw": 0.74,
+    "fh": 0.68,
+    "ar": 0.826
+  },
+  "wanita/papua_ikal": {
+    "fx": 0.22,
+    "fy": 0.31,
+    "fw": 0.56,
+    "fh": 0.64,
+    "ar": 1.124
+  },
+  "pria/papua_afro_senior": {
+    "fx": 0.1,
+    "fy": 0.34,
+    "fw": 0.8,
+    "fh": 0.65,
+    "ar": 0.826
+  },
+  "pria/papua_afro_elder": {
+    "fx": 0.11,
+    "fy": 0.36,
+    "fw": 0.78,
+    "fh": 0.63,
+    "ar": 0.805
+  },
+  "wanita/papua_ikal_senior": {
+    "fx": 0.21,
+    "fy": 0.34,
+    "fw": 0.58,
+    "fh": 0.62,
+    "ar": 1.112
+  },
+  "wanita/papua_ikal_elder": {
+    "fx": 0.21,
+    "fy": 0.34,
+    "fw": 0.58,
+    "fh": 0.62,
+    "ar": 1.118
+  },
+  "pria/udeng_young": {
+    "fx": 0.12,
+    "fy": 0.35,
+    "fw": 0.76,
+    "fh": 0.63,
+    "ar": 0.865
+  },
+  "pria/udeng_elder": {
+    "fx": 0.11,
+    "fy": 0.34,
+    "fw": 0.78,
+    "fh": 0.65,
+    "ar": 0.988
+  }
+}

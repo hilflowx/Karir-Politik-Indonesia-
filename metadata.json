@@ -1,0 +1,6 @@
+{
+  "name": "Karier Politik Indonesia",
+  "description": "Simulasi kehidupan dan kepemimpinan Indonesia dari masa kanak-kanak hingga puncak pemerintahan, lengkap dengan karier, usaha, keluarga, pemilu, dan kebijakan publik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
